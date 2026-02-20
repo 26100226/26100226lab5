@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lab5</string>
+    <string name="hint_city_input">Enter City Name (e.g., Lahore PB)</string>
+    <string name="btn_add">ADD</string>
+    <string name="btn_delete">DELETE</string>
+    <string name="toast_format_hint">Type like: Lahore PB</string>
+    <string name="toast_select_first">Select a city first</string>
+    <string name="dialog_delete_title">Delete city?</string>
+    <string name="dialog_delete_message">Delete %1$s?</string>
+</resources>
